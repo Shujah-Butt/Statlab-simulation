@@ -1,11 +1,21 @@
 # StatLab — Interactive Data Science & Statistics Simulation Platform
 
-An interactive browser-based simulation workbench built for **Term Project Option 3 (Simulation Website Clone / Interactive Simulation Platform)**, designed to run locally or via GitHub Pages with zero build dependencies.
+An interactive browser-based simulation workbench built for **Term Project Option 3 (Simulation Website Clone / Interactive Simulation Platform)**, structured cleanly with separated HTML, CSS, and JavaScript files and zero external build dependencies.
 
-## Features
+## Repository Structure
+
+```text
+├── index.html      # Semantic UI layout and interactive module controls
+├── styles.css      # Responsive grid styling, cards, and dark/light theme variables
+├── app.js          # Canvas rendering engine and statistical/ML simulation logic
+├── README.md       # Project overview, mathematical summary, and deployment guide
+└── .gitignore      # Standard macOS/Windows/IDE ignore rules
+```
+
+## Simulation Modules
 
 1. **Central Limit Theorem & Sampling Distribution (`01`)**
-   - Supports **Uniform**, **Right-Skewed**, **Bimodal**, **Normal**, and **Custom** (hand-drawn probability density directly on the population canvas).
+   - Supports **Uniform**, **Right-Skewed**, **Bimodal**, **Normal**, and **Custom** (hand-drawn probability density directly on the top canvas).
    - Animates repeated sample draws of size $n$ and compares the empirical distribution of $\bar{X}_n$ against the theoretical $\mathcal{N}(\mu, \sigma^2 / n)$ curve.
 
 2. **Gradient Descent Optimizer Race (`02`)**
@@ -18,5 +28,5 @@ An interactive browser-based simulation workbench built for **Term Project Optio
 
 ## How to Run Locally or Host on GitHub Pages
 
-- **Local:** Open `index.html` (or `statlab_simulator.html`) directly in any modern web browser, or serve the folder with any static server (e.g., `python -m http.server 8000`).
-- **GitHub Pages:** Push these files to a GitHub repository, go to **Settings → Pages**, select the main branch and root folder (`/ (root)`), and publish.
+- **Local:** Open `index.html` directly in any modern browser, or run `python3 -m http.server 8000` in the repository directory.
+- **GitHub Pages:** Push all files to your GitHub repository, open **Settings → Pages**, choose the `main` branch and `/ (root)` folder, and save.
